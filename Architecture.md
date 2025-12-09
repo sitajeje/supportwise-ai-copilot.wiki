@@ -78,6 +78,7 @@ Exposes business analytics via RPC functions:
 * ticket_by_tag
 
 This separates analytical logic from frontend, enabling BI integrations.
+---
 
 ## 4. AI Reasoning Layer (Gemini)
 
@@ -102,6 +103,7 @@ This separates analytical logic from frontend, enabling BI integrations.
 * vector search → similar tickets
 
 * Gemini → cluster insights + root causes
+---
 
 ## 5. UI / Interaction Layer
 
